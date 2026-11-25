@@ -5,7 +5,7 @@ Environment variables read by the prompt hook.
 | Variable | Default | Meaning |
 |---|---|---|
 | `FSR_HOME` | `~/.fsr` | Moves the whole state folder. |
-| `FSR_MODE` | `inject` | `inject`, `suggest` (log only to `~/.fsr/suggestions.jsonl`) or `off`. |
+| `FSR_MODE` | `inject` | `inject`, `suggest` (log only to `~/.fsr/suggestions.jsonl`) or `off`. `off` also suppresses the one-time install notice. |
 | `FSR_INJECT_BODY` | `on` | `off` stops injecting `SKILL.md` text. |
 | `FSR_BODY_HITS` | 2 | Max skill bodies injected per prompt. |
 | `FSR_BODY_LIMIT` | 8000 | Bytes per injected body. |
@@ -16,4 +16,4 @@ Environment variables read by the prompt hook.
 | `FSR_UI` | `on` | `off` hides the session banner and per-prompt notices. |
 | `FSR_GATE_WAIT` / `FSR_GATE_LEASE` | 2000 / 60000 ms | Wait and lease times used by the hook. |
 
-See [[Agent-Hook]] for what each setting changes.
+Query expansion and the agent slots have no variables: they are fixed in the hook. See [[Agent-Hook]] for what each setting changes.

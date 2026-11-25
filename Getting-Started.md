@@ -28,6 +28,8 @@ fastskillretrieval install --agent claude      # or: --agent codex
 
 `install` registers the prompt hook, adds the `/fsr-init-index` command and builds the index (`init-index --if-stale`), so the first prompt after installing is already covered. Codex requires you to trust the new hook once from its `/hooks` screen.
 
+`install` also leaves a marker file, `~/.fsr/installed-<agent>`. On the first session (Claude Code) or the first prompt (Codex) afterwards, the hook shows a one-time message inviting you to run `/fsr-init-index`, then deletes the marker. It is a `systemMessage`: only you see it, and it adds nothing to the model's context. Re-run `/fsr-init-index` after installing new plugins.
+
 Details: [[Agent-Hook]], [[CLI-Reference]], [[Configuration]].
 
 ## How the registry works
